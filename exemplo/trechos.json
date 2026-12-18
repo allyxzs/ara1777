@@ -1,0 +1,29 @@
+{
+  "crew": 20,
+  "segments": [
+    {
+      "label": "Start",
+      "distance_m": 100,
+      "rate_spm": 86,
+      "stroke_m": 1.8
+    },
+    {
+      "label": "Settle",
+      "distance_m": 200,
+      "rate_spm": 74,
+      "stroke_m": 2.0
+    },
+    {
+      "label": "Push",
+      "distance_m": 150,
+      "rate_spm": 78,
+      "stroke_m": 2.0
+    },
+    {
+      "label": "Finish",
+      "distance_m": 50,
+      "rate_spm": 88,
+      "stroke_m": 1.85
+    }
+  ]
+}
